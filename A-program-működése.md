@@ -9,4 +9,6 @@ A program a Sense Hat inerciális mérőegységének (IMU) segítségével, a k�
 A játék nagy méretű pályák kezelésére alkalmas és annak a megfelelő részletét jeleníti meg a készülék led kijelzőjén.
 Van lehetőség a pálya módosítására a kódon belül a "maze" változó tartalmának megváltoztatásával az előre definiált elemek használatának segítségével
 
-[Nyitóoldal](https://github.com/tmate93/mems/wiki/)
+[Nyitóoldal](https://github.com/tmate93/mems/wiki/)<br>
+[A program rövid leírása](https://github.com/tmate93/mems/wiki/A-program-r%C3%B6vid-le%C3%ADr%C3%A1sa)<br>
+[A program használata](https://github.com/tmate93/mems/wiki/A-program-haszn%C3%A1lata)
